@@ -10,13 +10,11 @@ To make a page for a product of the product factory on the kit, start with [GUID
 ```
 cd kit
 npm install
-npm run lint
 npm run build
 ```
 
 `npm install` takes the versions of `package-lock.json`. The ABIs of every contract the kit uses are kept in `src/abi/`
-with the code, so the kit works without the rest of the repository: `npm run lint`, `npm run build` and
-`npm run dev` (`src/App.jsx` with the wallet and network buttons only, at `http://localhost:3200`).
+with the code, so the kit works without the rest of the repository: `npm run build` and `npm run dev` (`src/App.jsx` with the wallet and network buttons only, at `http://localhost:3200`).
 
 `npm run abi` needs the build of the contracts, `test/build/artifacts.json` (`cd test && npm install && node build.js`).
 It writes the ABIs of `RomulToken`, `Marketing`, `Staking`, `Vault`, `Router`, `Lens`, `VaultLens`, `ProductLens`,
@@ -207,7 +205,3 @@ decoded: `address`, `name`, `args`, `blockNumber`, `transactionHash`. It returns
 - `src/main.jsx`, `src/App.jsx` providers and the wallet and network buttons
 - `scripts/abi.js` ABIs from the build of `test/`
 - `examples/` example pages on the kit: `examples/product/` one page of a product of the factory, run by `npm run example`
-
-## Check
-
-`npm run lint`.

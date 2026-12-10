@@ -14,7 +14,6 @@ the kit into your own project and what each part of the page reads is in [../../
 | `src/main.jsx` | Providers: `WagmiProvider` with `wagmiConfig` of the kit, `QueryClientProvider`, AppKit of the kit |
 | `index.html` | The page shell and its styles |
 | `vite.config.js` | The alias `@kit` to `kit/src`, dedupe, port 3300 |
-| `.eslintrc.cjs` | Node environment for `vite.config.js`; the rest is linted by the rules of the kit |
 
 ## Build variables
 

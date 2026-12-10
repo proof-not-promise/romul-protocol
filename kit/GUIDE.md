@@ -190,5 +190,5 @@ run time.
 
 ## 7. Before Arbitrum One
 
-`npm run lint` checks the example with the kit. For Arbitrum One, set `VITE_LENS_42161`, `VITE_PRODUCT_LENS_42161`,
+For Arbitrum One, set `VITE_LENS_42161`, `VITE_PRODUCT_LENS_42161`,
 `VITE_APPKIT_PROJECT_ID` and the staking address of your product, then build.
